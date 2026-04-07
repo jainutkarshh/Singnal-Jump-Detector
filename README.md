@@ -8,7 +8,7 @@ A dashcam-based real-time traffic signal violation detection system using YOLOv8
 
 ## Demo Screenshot
 
-![Demo Screenshot](docs/demo_screenshot.png)
+![Demo Screenshot](image.png)
 
 Red box = violation | Yellow line = stop line | Orange line = buffer zone | Cyan box = number-plate region
 
