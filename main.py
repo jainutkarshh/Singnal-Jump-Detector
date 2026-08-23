@@ -2,7 +2,8 @@ import cv2
 from detectors.signal_detector import SignalJumpingDetector
 from utils.evidence import capture_violation
 
-VIDEO_PATH = "tests/test_video1.mp4"
+VIDEO_PATH = "tests/test_video1" \
+".mp4"
 MODEL_PATH = "models/signal.pt"
 
 # ── colour palette ────────────────────────────────────────────────────────
